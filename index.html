@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: #fff5f7;
+  color: #704b57;
+  text-align: center;
+}
+
+header {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  background: linear-gradient(135deg, #ffe2eb, #fff7f4);
+}
+
+h1 {
+  font-size: 42px;
+  font-weight: normal;
+  font-style: italic;
+}
+
+p {
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+button {
+  background: #d986a2;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+section {
+  padding: 65px 25px;
+  max-width: 700px;
+  margin: auto;
+}
+
+h2 {
+  font-size: 29px;
+  font-weight: normal;
+  font-style: italic;
+}
+
+.photo {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 18px;
+  margin: 15px auto;
+}
+
+.message {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px #e9cbd5;
+}
+
+#secret {
+  display: none;
+}
+
+footer {
+  padding: 35px;
+  background: #ffe2eb;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <p>UNA PEQUEÑA SORPRESA PARA TI ❤️</p>
+  <h1>Hola, mi niña...</h1>
+  <p>He preparado algo especial para ti.</p>
+  <button onclick="document.getElementById('historia').scrollIntoView({behavior:'smooth'})">
+    Abrir mi sorpresa ❤️
+  </button>
+</header>
+
+<section id="historia">
+  <h2>Nuestra historia</h2>
+  <p>
+    Desde que llegaste a mi vida, has hecho que
+    muchos momentos sean especiales.
+    Quiero seguir creando miles de recuerdos contigo.
+  </p>
+
+  <!-- Aquí puedes añadir una foto vuestra -->
+  <img class="photo" src="foto1.jpg" alt="Un recuerdo nuestro">
+</section>
+
+<section>
+  <h2>Lo que admiro de ti</h2>
+  <div class="message">
+    <p>❤️ Tu forma de ser.</p>
+    <p>❤️ Tu sonrisa.</p>
+    <p>❤️ Tu manera de hacerme feliz.</p>
+    <p>❤️ Tu esfuerzo y tus ganas de conseguir tus sueños.</p>
+    <p>❤️ Simplemente, que seas tú.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Un mensaje para ti</h2>
+  <div class="message">
+    <p>
+      Sé que estás pasando por unos días complicados
+      y que los exámenes te están agobiando.
+      Pero quiero recordarte que eres capaz de conseguir
+      todo aquello que te propongas.
+    </p>
+    <p>
+      No te exijas ser perfecta. Estoy muy orgulloso
+      de ti y de todo lo que haces.
+    </p>
+    <p>Ojalá pudiera darte un abrazo ahora mismo.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Una última cosita...</h2>
+  <button onclick="document.getElementById('secret').style.display='block'">
+    Pulsa aquí ❤️
+  </button>
+
+  <div id="secret" class="message">
+    <h2>Te quiero muchísimo.</h2>
+    <p>
+      Gracias por formar parte de mi vida.
+      Esto es solo una pequeña sorpresa para recordártelo.
+    </p>
+    <p>Siempre contigo. ❤️</p>
+  </div>
+</section>
+
+<footer>
+  Hecho con muchísimo cariño ❤️
+</footer>
+
+</body>
+</html>
