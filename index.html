@@ -1,162 +1,238 @@
 
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Para ti ❤️</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi pequeña ❤️</title>
 
-<style>
-* {
-  box-sizing: border-box;
-}
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-body {
-  margin: 0;
-  font-family: Georgia, serif;
-  background: #fff5f7;
-  color: #704b57;
-  text-align: center;
-}
+        body {
+            font-family: Georgia, serif;
+            background: #fff7f8;
+            color: #59434a;
+            line-height: 1.8;
+        }
 
-header {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 30px;
-  background: linear-gradient(135deg, #ffe2eb, #fff7f4);
-}
+        header {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #f8dce3, #fceef1, #f4d5df);
+        }
 
-h1 {
-  font-size: 42px;
-  font-weight: normal;
-  font-style: italic;
-}
+        header h1 {
+            font-size: clamp(2.2rem, 6vw, 3.5rem);
+            margin-bottom: 20px;
+            color: #a64d69;
+        }
 
-p {
-  line-height: 1.8;
-  font-size: 17px;
-}
+        header p {
+            font-size: 1.15rem;
+            max-width: 550px;
+        }
 
-button {
-  background: #d986a2;
-  color: white;
-  border: none;
-  padding: 15px 25px;
-  border-radius: 30px;
-  font-size: 16px;
-  cursor: pointer;
-}
+        button {
+            background: #c76b87;
+            color: white;
+            border: none;
+            padding: 15px 28px;
+            border-radius: 30px;
+            font-size: 1rem;
+            cursor: pointer;
+            margin-top: 25px;
+            transition: 0.3s;
+        }
 
-section {
-  padding: 65px 25px;
-  max-width: 700px;
-  margin: auto;
-}
+        button:hover {
+            background: #a94e6b;
+            transform: scale(1.04);
+        }
 
-h2 {
-  font-size: 29px;
-  font-weight: normal;
-  font-style: italic;
-}
+        .section {
+            max-width: 850px;
+            margin: 55px auto;
+            padding: 35px 25px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(150, 80, 100, 0.08);
+            text-align: center;
+        }
 
-.photo {
-  width: 100%;
-  max-width: 320px;
-  border-radius: 18px;
-  margin: 15px auto;
-}
+        h2 {
+            color: #b65c78;
+            font-size: 2rem;
+            margin-bottom: 25px;
+        }
 
-.message {
-  background: white;
-  padding: 25px;
-  border-radius: 20px;
-  box-shadow: 0 5px 20px #e9cbd5;
-}
+        .photo {
+            display: block;
+            width: 100%;
+            max-width: 650px;
+            max-height: 600px;
+            object-fit: cover;
+            margin: 0 auto 30px;
+            border-radius: 15px;
+        }
 
-#secret {
-  display: none;
-}
+        .message {
+            font-size: 1.12rem;
+            text-align: left;
+            white-space: normal;
+        }
 
-footer {
-  padding: 35px;
-  background: #ffe2eb;
-}
-</style>
+        .admiration {
+            list-style: none;
+            text-align: left;
+            max-width: 550px;
+            margin: auto;
+        }
+
+        .admiration li {
+            padding: 10px 0;
+        }
+
+        .admiration li::before {
+            content: "♥ ";
+            color: #c76b87;
+        }
+
+        #surprise {
+            display: none;
+            margin-top: 25px;
+            color: #a64d69;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 35px 20px;
+            color: #a66a7c;
+        }
+
+        @media (max-width: 600px) {
+            .section {
+                margin: 25px 15px;
+                padding: 25px 18px;
+            }
+
+            .photo {
+                max-height: 450px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<header>
-  <p>UNA PEQUEÑA SORPRESA PARA TI ❤️</p>
-  <h1>Hola, mi niña...</h1>
-  <p>He preparado algo especial para ti.</p>
-  <button onclick="document.getElementById('historia').scrollIntoView({behavior:'smooth'})">
-    Abrir mi sorpresa ❤️
-  </button>
-</header>
+    <header>
+        <h1>Hola, mi enfermera favorita.</h1>
 
-<section id="historia">
-  <h2>Nuestra historia</h2>
-  <p>
-    Desde que llegaste a mi vida, has hecho que
-    muchos momentos sean especiales.
-    Quiero seguir creando miles de recuerdos contigo.
-  </p>
+        <p>
+            He preparado una pequeña sorpresa para recordarte
+            lo muchísimo que te quiero.
+        </p>
 
-  <!-- Aquí puedes añadir una foto vuestra -->
-  <img class="photo" src="foto1.jpg" alt="Un recuerdo nuestro">
-</section>
+        <button onclick="mostrarMensaje()">
+            Pulsa cuando estés agobiada
+        </button>
+    </header>
 
-<section>
-  <h2>Lo que admiro de ti</h2>
-  <div class="message">
-    <p>❤️ Tu forma de ser.</p>
-    <p>❤️ Tu sonrisa.</p>
-    <p>❤️ Tu manera de hacerme feliz.</p>
-    <p>❤️ Tu esfuerzo y tus ganas de conseguir tus sueños.</p>
-    <p>❤️ Simplemente, que seas tú.</p>
-  </div>
-</section>
+    <section class="section">
+        <h2>Te quiero</h2>
 
-<section>
-  <h2>Un mensaje para ti</h2>
-  <div class="message">
-    <p>
-      Sé que estás pasando por unos días complicados
-      y que los exámenes te están agobiando.
-      Pero quiero recordarte que eres capaz de conseguir
-      todo aquello que te propongas.
-    </p>
-    <p>
-      No te exijas ser perfecta. Estoy muy orgulloso
-      de ti y de todo lo que haces.
-    </p>
-    <p>Ojalá pudiera darte un abrazo ahora mismo.</p>
-  </div>
-</section>
+        <img
+            class="photo"
+            src="IMG_1343.jpg"
+            alt="Un recuerdo muy especial juntos"
+        >
 
-<section>
-  <h2>Una última cosita...</h2>
-  <button onclick="document.getElementById('secret').style.display='block'">
-    Pulsa aquí ❤️
-  </button>
+        <p class="message">
+            Hola mi pequeña, quiero decirte que lo estás haciendo todo increíble.
+            Gracias por todo lo que estás haciendo por mí, estoy muy enamorado
+            de ti, amor. Sé que tengo que estudiar pero tú vas por delante,
+            y quiero darte siempre mi cariño y demostrarte lo mucho que te quiero.
+            Por una vida juntos, te amo mucho mi amor.
+        </p>
+    </section>
 
-  <div id="secret" class="message">
-    <h2>Te quiero muchísimo.</h2>
-    <p>
-      Gracias por formar parte de mi vida.
-      Esto es solo una pequeña sorpresa para recordártelo.
-    </p>
-    <p>Siempre contigo. ❤️</p>
-  </div>
-</section>
+    <section class="section">
+        <h2>Lo que admiro de ti</h2>
 
-<footer>
-  Hecho con muchísimo cariño ❤️
-</footer>
+        <ul class="admiration">
+            <li>Tu forma de ser y de cuidar a los demás.</li>
+            <li>Lo trabajadora y constante que eres.</li>
+            <li>Tu sonrisa y la felicidad que me transmites.</li>
+            <li>La manera en la que haces especiales los pequeños momentos.</li>
+            <li>La persona tan increíble que eres.</li>
+        </ul>
+    </section>
+
+    <section class="section">
+        <h2>Un mensaje para ti</h2>
+
+        <p class="message">
+            Sé que estás pasando por una época de muchos exámenes y que
+            a veces puede resultar complicado. Pero quiero que sepas que
+            estoy muy orgulloso de ti.
+
+            No te exijas ser perfecta. Confía en ti, en todo lo que has
+            trabajado y en lo que eres capaz de conseguir.
+
+            Y recuerda que, pase lo que pase, voy a estar aquí para apoyarte,
+            escucharte y recordarte lo increíble que eres.
+        </p>
+    </section>
+
+    <section class="section">
+        <h2>Una última cosita...</h2>
+
+        <p>
+            Hay algo que quiero que recuerdes siempre.
+        </p>
+
+        <button onclick="mostrarSorpresa()">
+            Pulsa aquí ❤️
+        </button>
+
+        <p id="surprise">
+            Te quiero muchísimo, mi pequeña.
+            Ojalá nos queden infinitos momentos juntos.
+            ❤️
+        </p>
+    </section>
+
+    <footer>
+        Hecho con muchísimo cariño ❤️
+    </footer>
+
+    <script>
+        function mostrarMensaje() {
+            alert(
+                "Respira, mi pequeña. Lo estás haciendo increíble. " +
+                "Confío muchísimo en ti y estoy muy orgulloso de ti. " +
+                "Te quiero muchísimo. ❤️"
+            );
+        }
+
+        function mostrarSorpresa() {
+            document.getElementById("surprise").style.display = "block";
+        }
+    </script>
 
 </body>
+</html>
+
 </html>
